@@ -1,0 +1,5 @@
+kind: wasmer.io/App.v0
+
+volumes:
+  - name: ruanggerak-upload
+    mount: /app/public/upload
